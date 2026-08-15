@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="en"><Esri><CreaDate>20260426</CreaDate><CreaTime>21455100</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>TRUE</SyncOnce><DataProperties><lineage><Process ToolSource="c:\users\pcs\appdata\local\programs\arcgis\pro\Resources\ArcToolbox\toolboxes\Spatial Analyst Tools.tbx\RasterCalculator" Date="20260426" Time="214551">RasterCalculator Con(("lulc_final1.tif" == 5), 1) D:\Soil_Erosion_RUSLE_Chamarajanagar\01_Raw_Data\mask_water</Process></lineage></DataProperties></Esri></metadata>

@@ -1,0 +1,18 @@
+# GIS auxiliary files
+*.aux.xml
+
+# Windows/system files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Download utilities
+wget.exe
+.wget-hsts
+
+# Python cache
+__pycache__/
+*.pyc

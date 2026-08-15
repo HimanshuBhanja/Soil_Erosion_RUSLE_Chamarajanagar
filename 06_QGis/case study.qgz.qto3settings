@@ -1,0 +1,174 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "tracks": [
+        {
+          "enabled": false,
+          "keyframes": [],
+          "name": "Track",
+          "type": 64
+        }
+      ]
+    },
+    "layers": {
+      "Flow_Accumulation_8757fbc6_8a40_4a0f_97b5_e607fb29c785": {
+        "enabled": true,
+        "tracks": []
+      },
+      "Flow_Accumulation_a92b766a_01cb_4602_87c7_f9a3ba0b265d": {
+        "enabled": true,
+        "tracks": []
+      },
+      "LS_Factor_307b34ac_ef4c_4b3c_b086_a680281da75e": {
+        "enabled": true,
+        "tracks": []
+      },
+      "LS_corrected_6d13a470_44a4_44e0_8793_2c2d51dcb825": {
+        "enabled": true,
+        "tracks": []
+      },
+      "Slope_370c101a_6212_40cd_9d38_d5f54efee5ad": {
+        "enabled": true,
+        "tracks": []
+      },
+      "dem_utm_4b2bf8b7_c8cb_47a6_b3b1_b541514596bd": {
+        "enabled": true,
+        "tracks": []
+      },
+      "dem_utm__no_sinks__4ed3cf72_d31f_42b5_a149_bd522598cded": {
+        "enabled": true,
+        "tracks": []
+      },
+      "dem_utm__no_sinks__81725625_659b_4472_b3ec_bfe57ddb4ab8": {
+        "enabled": true,
+        "tracks": []
+      },
+      "fp:24d5c111": {
+        "enabled": true,
+        "tracks": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 0,
+      "layerId": "LS_corrected_6d13a470_44a4_44e0_8793_2c2d51dcb825",
+      "name": "LS_corrected",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "LS_Factor_307b34ac_ef4c_4b3c_b086_a680281da75e",
+      "name": "LS Factor",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "Slope_370c101a_6212_40cd_9d38_d5f54efee5ad",
+      "name": "Slope",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "comboBox_ClipLayer": null,
+        "horizontalSlider_DEMSize": 2,
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "155615f5",
+            "name": "map (canvas)",
+            "properties": {
+              "checkBox_Shading": true,
+              "checkBox_TransparentBackground": false,
+              "colorButton_Color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "comboBox_TextureSize": "1024",
+              "layerIds": [],
+              "lineEdit_ImageFile": "",
+              "radioButton_JPEG": true,
+              "spinBox_Opacity": 100
+            },
+            "type": 0
+          }
+        ],
+        "mtlId": "155615f5",
+        "spinBox_Roughening": 1,
+        "spinBox_Size": 3,
+        "spinBox_TileSideSegments": 500
+      },
+      "visible": true
+    },
+    {
+      "geomType": 0,
+      "layerId": "dem_utm__no_sinks__81725625_659b_4472_b3ec_bfe57ddb4ab8",
+      "name": "dem_utm [no sinks]",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "Flow_Accumulation_a92b766a_01cb_4602_87c7_f9a3ba0b265d",
+      "name": "Flow Accumulation",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "Flow_Accumulation_8757fbc6_8a40_4a0f_97b5_e607fb29c785",
+      "name": "Flow Accumulation",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "dem_utm__no_sinks__4ed3cf72_d31f_42b5_a149_bd522598cded",
+      "name": "dem_utm [no sinks]",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "dem_utm_4b2bf8b7_c8cb_47a6_b3b1_b541514596bd",
+      "name": "dem_utm",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:24d5c111",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "Version": 21000
+}
