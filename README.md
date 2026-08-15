@@ -1,5 +1,10 @@
 # Soil Erosion Estimation Using RUSLE — Chamarajanagar, Karnataka
 
+## Academic Context
+
+- **Program:** M.Sc. Agriculture Analytics
+- **Members:** Yashaswini H V, Himanshu Bhanja
+
 ## Overview
 
 GIS and remote-sensing-based assessment of soil erosion risk in **Chamarajanagar District, Karnataka, India**, using the **Revised Universal Soil Loss Equation (RUSLE)**.
